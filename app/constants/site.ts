@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Model conversations, credits, and tool runs in your database",
       "Grant assistant entitlements after successful checkout",
       "Swap the placeholder UI for your chat workspace"
+    ]
+  },
+  "login": {
+    "eyebrow": "Operator login",
+    "title": "Enter the assistant workspace without losing the workflow context.",
+    "description": "Sign in to review conversations, seat access, and premium tool usage from one command surface.",
+    "audience": "Founders, operators, and paid workspace members",
+    "emailLabel": "Work email",
+    "emailPlaceholder": "operator@team.com",
+    "emailHint": "Use the email tied to your assistant workspace or billing seat.",
+    "trustPoints": [
+      "Passwordless access keeps the workspace fast for paid teams.",
+      "Seat, credit, and support state stay attached to one identity.",
+      "Buyers can move from pricing into activation without a second onboarding path."
     ]
   },
   "heroMetrics": [
